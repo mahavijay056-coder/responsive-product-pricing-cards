@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Choose Your Perfect Plan</h1>
+        <p>Simple pricing for everyone. Upgrade anytime.</p>
+    </header>
+
+    <div class="billing">
+        <span>Monthly</span>
+        <label class="switch">
+            <input type="checkbox" id="billingToggle">
+            <span class="slider"></span>
+        </label>
+        <span>Yearly</span>
+    </div>
+
+    <main class="pricing-container">
+
+        <div class="pricing-card">
+            <h2>Basic</h2>
+            <p>Perfect for beginners</p>
+            <h3><span class="price" data-monthly="9" data-yearly="90">$9</span><small>/month</small></h3>
+            <ul>
+                <li>5 Projects</li>
+                <li>Basic Support</li>
+                <li>10 GB Storage</li>
+            </ul>
+            <button>Get Started</button>
+        </div>
+
+        <div class="pricing-card popular">
+            <span class="badge">Popular</span>
+            <h2>Pro</h2>
+            <p>Best for professionals</p>
+            <h3><span class="price" data-monthly="19" data-yearly="190">$19</span><small>/month</small></h3>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>Priority Support</li>
+                <li>50 GB Storage</li>
+            </ul>
+            <button>Choose Pro</button>
+        </div>
+
+        <div class="pricing-card">
+            <h2>Premium</h2>
+            <p>For growing businesses</p>
+            <h3><span class="price" data-monthly="29" data-yearly="290">$29</span><small>/month</small></h3>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>24/7 Support</li>
+                <li>Unlimited Storage</li>
+            </ul>
+            <button>Get Premium</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
